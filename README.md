@@ -23,7 +23,7 @@ La descarga oficial se publicará en la página de Releases cuando se cierre el 
 
 ## Licencias, fuentes y contacto
 
-- [Borrador bilingüe de licencia de uso](LICENSE.txt)
+- [Licencia de uso bilingüe](LICENSE.txt)
 - [Avisos de terceros](THIRD_PARTY_NOTICES.md) y [fuentes y sustitución de bibliotecas](SOURCES.md)
 - [Historial de versiones](CHANGELOG.md)
 - Soporte y errores: titankodelabs@gmail.com. Incluye la versión y pasos reproducibles con archivos sintéticos.

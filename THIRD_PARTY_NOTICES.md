@@ -13,5 +13,5 @@ Titan Audio Converter utiliza **Qt y Qt for Python 6.8.3 (LGPL-3.0-only)**, **FF
 | PyInstaller 6.12.0 | Bootloader integrado en el EXE. GPLv2 con excepción de empaquetado y archivos bajo Apache-2.0 según upstream. |
 | Gráficos | Recursos oficiales entregados por TitanKode Labs e iconos propios. |
 
-**Freeware de código cerrado.** Consulta el borrador `LICENSE.txt`. El paquete con motor incluido requiere cerrar antes de publicar las fuentes y avisos de las dependencias estáticas de FFmpeg-Builds. La variante con motor externo contiene las DLL de escucha de Qt, mientras que FFmpeg y FFprobe para conversión los obtiene el usuario. Antes de publicar, habilita el acceso a las fuentes correspondientes de los componentes cubiertos que redistribuya el paquete elegido.
+**Freeware de código cerrado.** Consulta la licencia de uso `LICENSE.txt`. El paquete con motor incluido requiere cerrar antes de publicar las fuentes y avisos de las dependencias estáticas de FFmpeg-Builds. La variante con motor externo contiene las DLL de escucha de Qt, mientras que FFmpeg y FFprobe para conversión los obtiene el usuario. Antes de publicar, habilita el acceso a las fuentes correspondientes de los componentes cubiertos que redistribuya el paquete elegido.
 

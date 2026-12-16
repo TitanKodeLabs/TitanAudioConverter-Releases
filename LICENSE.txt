@@ -1,4 +1,4 @@
-BORRADOR DE LICENCIA DE USO / DRAFT SOFTWARE LICENSE
+LICENCIA DE USO / SOFTWARE LICENSE
 Titan Audio Converter 1.0.0
 Copyright © 2026 David Agudo · TitanKode Labs
 
@@ -61,4 +61,4 @@ ENGLISH
    warranty or liability that cannot lawfully be excluded remains unaffected.
    Contact: titankodelabs@gmail.com.
 
-Borrador sin revisión jurídica / Draft without legal review.
+Licencia sin revisión jurídica / License without legal review.
